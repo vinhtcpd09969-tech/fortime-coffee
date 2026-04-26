@@ -1,4 +1,5 @@
 ☕ Hệ Thống Quản Lý Quán Cà Phê ForTime
+
 Dự án là một ứng dụng web quản lý quán cà phê được xây dựng bằng PHP thuần theo mô hình kiến trúc MVC. Hệ thống cung cấp giải pháp toàn diện từ nghiệp vụ bán hàng tại quầy đến việc quản lý nhân sự và theo dõi doanh thu dành cho chủ cửa hàng.
 
 ✨ Tính năng chính
